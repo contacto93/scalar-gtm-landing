@@ -1,0 +1,1657 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scalar | Prospección B2B Operada por Pablo Navarro</title>
+  <meta name="description" content="Prospección B2B multicanal operada personalmente por Pablo Navarro, Fractional Account Executive & GTM Engineer para empresas en Chile, LATAM y US." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter (Cero fuentes monoespaciadas) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+            sans: ['Inter', '"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#060F22',
+              900: '#08162F',
+              850: '#0A1936',
+              800: '#0B1D3A',
+              750: '#0E234A',
+              700: '#11264B',
+              600: '#132D59'
+            },
+            brand: {
+              royal: '#2563EB',
+              blue: '#1D4ED8',
+              deep: '#1E40AF',
+              sky: '#0EA5E9',
+              cyan: '#00E5FF',
+              ice: '#F0F7FF'
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FFFFFF;
+      color: #0A1936;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+
+    .headline-tight {
+      letter-spacing: -0.025em;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* 0. Sticky Executive Navy Header */
+    .header-navy-glass {
+      background: rgba(10, 26, 58, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(56, 189, 248, 0.22);
+    }
+
+    .cta-header-gradient {
+      background: linear-gradient(135deg, #0EA5E9 0%, #2563EB 100%);
+    }
+    .cta-header-gradient:hover {
+      background: linear-gradient(135deg, #0284C7 0%, #1D4ED8 100%);
+    }
+
+    /* 1. White Hero with Subtle Architectural Grid & Ice Halo */
+    .hero-white-grid {
+      background-color: #FFFFFF;
+      background-image:
+        radial-gradient(680px circle at 90% 10%, rgba(14, 165, 233, 0.085), transparent 62%),
+        radial-gradient(520px circle at 8% 30%, rgba(37, 99, 235, 0.045), transparent 60%),
+        linear-gradient(to right, rgba(15, 23, 42, 0.032) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 23, 42, 0.032) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+    }
+
+    /* 2. Executive Navy Section (#0B1D3A + Sapphire Radial Light) */
+    .section-navy-dilemma {
+      background:
+        radial-gradient(640px circle at 85% 18%, rgba(19, 45, 89, 0.95), transparent 65%),
+        radial-gradient(560px circle at 12% 82%, rgba(14, 165, 233, 0.09), transparent 62%),
+        #0B1D3A;
+    }
+
+    /* 4. Deep Leadership Navy Gradient (#08162F -> #0E234A) */
+    .section-navy-leadership {
+      background:
+        radial-gradient(620px circle at 18% 22%, rgba(56, 189, 248, 0.10), transparent 62%),
+        linear-gradient(135deg, #08162F 0%, #0E234A 100%);
+    }
+
+    /* 6. Closing Conversion Navy (#0A1936 -> #060F22) */
+    .section-navy-closing {
+      background:
+        radial-gradient(650px circle at 50% 0%, rgba(37, 99, 235, 0.20), transparent 65%),
+        linear-gradient(180deg, #0A1936 0%, #060F22 100%);
+    }
+
+    /* Portrait Framing: Centers face, blazer & tie while cropping bottom pin cleanly */
+    .pablo-photo-crop {
+      object-fit: cover;
+      object-position: 50% 15%;
+    }
+
+    .portrait-glass-caption {
+      background: rgba(7, 18, 40, 0.86);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+
+    /* Smooth Language Transition */
+    .lang-fade {
+      transition: opacity 0.16s ease;
+    }
+    .lang-switching .lang-fade {
+      opacity: 0.38;
+    }
+  </style>
+</head>
+
+<body class="antialiased selection:bg-blue-600/15 selection:text-blue-950">
+
+  <!-- Hidden Local File Input ONLY triggered if preview sandbox blocks relative pablo-navarro.png -->
+  <input
+    type="file"
+    id="local-photo-picker"
+    accept="image/*"
+    class="hidden"
+    onchange="handleLocalPhotoUpload(event)"
+  />
+
+  <!-- ========================================================= -->
+  <!-- 0. STICKY EXECUTIVE NAVY HEADER (CONTRASTS WHITE HERO)    -->
+  <!-- ========================================================= -->
+  <header class="sticky top-0 z-50 header-navy-glass">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-3">
+      <!-- Left: Scalar 3D Isometric Circuit Cube SVG (No white borders) + Wordmark -->
+      <a href="#" class="flex items-center gap-3 group focus:outline-none">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+          <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-label="Scalar Logo">
+            <defs>
+              <linearGradient id="scalarStrokeFront" x1="12" y1="14" x2="86" y2="88" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#38BDF8" />
+                <stop offset="50%" stop-color="#00E5FF" />
+                <stop offset="100%" stop-color="#2563EB" />
+              </linearGradient>
+              <linearGradient id="scalarStrokeSide" x1="86" y1="14" x2="108" y2="106" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#2563EB" />
+                <stop offset="60%" stop-color="#38BDF8" />
+                <stop offset="100%" stop-color="#00E5FF" />
+              </linearGradient>
+              <linearGradient id="scalarCircuitTrace" x1="18" y1="18" x2="82" y2="82" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#38BDF8" />
+                <stop offset="52%" stop-color="#00E5FF" />
+                <stop offset="100%" stop-color="#2563EB" />
+              </linearGradient>
+            </defs>
+
+            <!-- Isometric Right Face (#0D2247) -->
+            <polygon points="86,14 108,32 108,106 86,88" fill="#0D2247" stroke="url(#scalarStrokeSide)" stroke-width="2.8" stroke-linejoin="round" />
+            <path d="M95 35 V62 L102 68" stroke="#00E5FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+            <circle cx="95" cy="35" r="2.6" fill="#00E5FF" />
+            <path d="M94 75 L102 85" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" />
+            <circle cx="102" cy="85" r="2.5" fill="#00E5FF" />
+
+            <!-- Isometric Bottom Face (#07132B) -->
+            <polygon points="12,88 86,88 108,106 34,106" fill="#07132B" stroke="url(#scalarStrokeSide)" stroke-width="2.8" stroke-linejoin="round" />
+            <path d="M34 96 H66 L76 102" stroke="#00E5FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+            <circle cx="34" cy="96" r="2.6" fill="#00E5FF" />
+            <circle cx="84" cy="97" r="2.3" fill="#38BDF8" />
+
+            <!-- Front Cube Face (#07132B) -->
+            <rect x="12" y="14" width="74" height="74" rx="4" fill="#07132B" stroke="url(#scalarStrokeFront)" stroke-width="3.2" />
+            <path d="M14 86 L36 64 M84 16 L62 38" stroke="#2563EB" stroke-width="2.1" opacity="0.75" />
+
+            <!-- Circuit Traces & Nodes -->
+            <path d="M22 60 V24 H48" stroke="url(#scalarCircuitTrace)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M30 50 V32 H46" stroke="url(#scalarCircuitTrace)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="46" cy="32" r="4.2" fill="#00E5FF" />
+
+            <path d="M76 42 V78 H50" stroke="url(#scalarCircuitTrace)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M68 52 V70 H52" stroke="url(#scalarCircuitTrace)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="52" cy="70" r="4.2" fill="#00E5FF" />
+
+            <path d="M58 24 H76 V36" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="67" cy="34" r="3.4" fill="#00E5FF" />
+
+            <path d="M40 78 H22 V66" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="31" cy="68" r="3.4" fill="#00E5FF" />
+
+            <!-- Center Core Diamond -->
+            <rect x="37" y="39" width="24" height="24" rx="2.5" fill="#0D2247" stroke="#2563EB" stroke-width="2.4" />
+            <polygon points="49,44 56,51 49,58 42,51" fill="#00E5FF" />
+          </svg>
+        </div>
+
+        <div class="flex items-center gap-2.5">
+          <span class="font-heading text-lg sm:text-xl font-extrabold tracking-wide text-white leading-none">SCALAR</span>
+          <span class="hidden sm:inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-heading font-semibold bg-sky-400/15 text-sky-300 border border-sky-400/25 lang-fade" data-i18n="brandTagline">
+            GTM Partner
+          </span>
+        </div>
+      </a>
+
+      <!-- Center Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-8 font-heading text-sm font-semibold text-[#CBD5E1]">
+        <a href="#problema" class="hover:text-white transition-colors lang-fade" data-i18n="navProblem">El Dilema</a>
+        <a href="#metodo" class="hover:text-white transition-colors lang-fade" data-i18n="navMethod">Método</a>
+        <a href="#liderazgo" class="hover:text-white transition-colors lang-fade" data-i18n="navLeadership">Operación Directa</a>
+        <a href="#comparativa" class="hover:text-white transition-colors lang-fade" data-i18n="navComparison">Comparativa</a>
+      </nav>
+
+      <!-- Right Controls: Pill ES | EN + High-Contrast Gradient CTA + Mobile Menu Button -->
+      <div class="flex items-center gap-2.5 sm:gap-3">
+        <!-- Bilingual Pill Switcher integrated on Navy -->
+        <div role="group" aria-label="Selector de idioma" class="inline-flex items-center p-1 rounded-full bg-white/10 border border-sky-300/25 font-heading text-xs">
+          <button
+            type="button"
+            id="btn-lang-es"
+            onclick="setLanguage('es')"
+            class="px-2.5 sm:px-3 py-1 rounded-full font-bold transition-all bg-sky-400 text-[#061024] shadow-sm"
+          >
+            ES
+          </button>
+          <button
+            type="button"
+            id="btn-lang-en"
+            onclick="setLanguage('en')"
+            class="px-2.5 sm:px-3 py-1 rounded-full font-semibold transition-all text-slate-300 hover:text-white"
+          >
+            EN
+          </button>
+        </div>
+
+        <a
+          href="https://calendar.app.google/zyDsfkA3uVtDo3aG9"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hidden sm:inline-flex font-heading items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-white cta-header-gradient shadow-md shadow-sky-500/20 transition-all"
+        >
+          <svg class="w-4 h-4 text-white flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
+          <span class="lang-fade" data-i18n="navCta">Agendar Diagnóstico</span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          onclick="toggleMobileMenu()"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl bg-white/10 hover:bg-white/15 border border-sky-300/20 text-white transition-colors"
+        >
+          <svg id="icon-menu-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg id="icon-menu-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu on Navy Background -->
+    <div id="mobile-nav-panel" class="hidden lg:hidden border-t border-sky-400/20 bg-[#08162F]/98 px-4 pt-3 pb-5 space-y-3">
+      <nav class="flex flex-col space-y-1 font-heading text-sm font-semibold text-[#CBD5E1]">
+        <a href="#problema" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white/10 hover:text-white transition-colors lang-fade" data-i18n="navProblem">El Dilema</a>
+        <a href="#metodo" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white/10 hover:text-white transition-colors lang-fade" data-i18n="navMethod">Método</a>
+        <a href="#liderazgo" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white/10 hover:text-white transition-colors lang-fade" data-i18n="navLeadership">Operación Directa</a>
+        <a href="#comparativa" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-white/10 hover:text-white transition-colors lang-fade" data-i18n="navComparison">Comparativa</a>
+      </nav>
+      <a
+        href="https://calendar.app.google/zyDsfkA3uVtDo3aG9"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="w-full font-heading inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-sm font-bold text-white cta-header-gradient shadow-md"
+      >
+        <span class="lang-fade" data-i18n="heroPrimaryCta">Agendar Diagnóstico de 25 min</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================================================= -->
+    <!-- 1. HERO SECTION (PURE WHITE #FFFFFF + SUBTLE GRID)        -->
+    <!-- ========================================================= -->
+    <section class="hero-white-grid pt-12 pb-16 sm:pt-16 sm:pb-24 lg:pt-20 lg:pb-28 border-b border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          <!-- Left Column -->
+          <div class="lg:col-span-7 space-y-6 sm:space-y-7">
+            <!-- Top Availability Badge -->
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-blue-50/95 border border-blue-200/90 shadow-sm">
+              <span class="relative flex h-2.5 w-2.5 flex-shrink-0">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+              </span>
+              <span class="font-heading text-xs font-bold text-[#0A1936] tracking-tight lang-fade" data-i18n="heroBadge">
+                Operación comercial senior 1 a 1 · Cupo limitado a 4 empresas activas
+              </span>
+            </div>
+
+            <!-- H1 Headline -->
+            <h1 class="font-heading text-3xl sm:text-5xl lg:text-[3.2rem] font-extrabold text-[#0A1936] leading-[1.12] headline-tight lang-fade" data-i18n="heroTitle">
+              Pipeline B2B predecible con decisores reales, operado personalmente por un especialista senior.
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="text-base sm:text-lg text-[#475569] leading-relaxed max-w-2xl lang-fade" data-i18n="heroSubtitle">
+              Abro conversaciones comerciales con Socios, Gerentes Generales y Directores para tu empresa sin bots genéricos ni meses de curva de aprendizaje contratando a ciegas. Ingeniería propia de señales de mercado respaldada por contacto humano real en correo, teléfono, LinkedIn y WhatsApp.
+            </p>
+
+            <!-- Primary & Secondary CTAs -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
+              <a
+                href="https://calendar.app.google/zyDsfkA3uVtDo3aG9"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-heading inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl text-sm sm:text-base font-bold text-white bg-[#1D4ED8] hover:bg-[#1E40AF] shadow-lg shadow-blue-700/20 transition-all"
+              >
+                <svg class="w-5 h-5 text-sky-200 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span class="lang-fade" data-i18n="heroPrimaryCta">Agendar Diagnóstico de 25 min</span>
+              </a>
+
+              <a
+                id="hero-whatsapp-link"
+                href="https://wa.me/56988069889?text=Hola%20Pablo%2C%20vi%20gtm.scalar-app.com%20y%20me%20gustar%C3%ADa%20evaluar%20c%C3%B3mo%20activar%20prospecci%C3%B3n%20B2B."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-heading inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl text-sm sm:text-base font-semibold text-[#0A1936] bg-white hover:bg-slate-50 border border-slate-300 hover:border-slate-400 shadow-sm transition-all"
+              >
+                <svg class="w-5 h-5 text-emerald-600 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+                <span class="lang-fade" data-i18n="heroSecondaryCta">Hablar con Pablo por WhatsApp</span>
+              </a>
+            </div>
+
+            <!-- Mini Human Credential with Circular Photo Avatar -->
+            <div class="pt-2">
+              <a href="#liderazgo" class="inline-flex items-center gap-3.5 p-2.5 pr-4 rounded-2xl bg-slate-50/95 hover:bg-blue-50/60 border border-slate-200/90 transition-colors group">
+                <div class="relative w-11 h-11 rounded-full overflow-hidden border-2 border-blue-600/30 bg-[#0B1D3A] flex items-center justify-center flex-shrink-0 shadow-sm">
+                  <img
+                    src="pablo-navarro.png"
+                    alt="Pablo Navarro"
+                    data-pablo-photo
+                    onerror="handlePhotoFallback(this)"
+                    class="w-full h-full pablo-photo-crop"
+                  />
+                  <span data-pablo-initials class="hidden font-heading text-xs font-extrabold text-white">PN</span>
+                </div>
+                <div class="text-left">
+                  <p class="text-xs sm:text-sm font-semibold text-[#0A1936] group-hover:text-blue-800 transition-colors lang-fade" data-i18n="heroCredLine1">
+                    Atendido y ejecutado directamente por Pablo Navarro
+                  </p>
+                  <p class="text-[11px] sm:text-xs text-slate-500 lang-fade" data-i18n="heroCredLine2">
+                    Fractional AE &amp; GTM Engineer · Sin delegar tus cuentas en perfiles junior ni bots
+                  </p>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Executive Weekly Execution Panel -->
+          <div class="lg:col-span-5">
+            <div class="rounded-2xl bg-white border border-slate-200/95 shadow-xl shadow-slate-900/[0.07] overflow-hidden">
+              <!-- Card Header -->
+              <div class="bg-[#0A1936] px-5 sm:px-6 py-4 flex items-center justify-between gap-2 border-b border-sky-400/20">
+                <div>
+                  <p class="text-[11px] font-heading font-bold uppercase tracking-wider text-sky-300 lang-fade" data-i18n="panelEyebrow">
+                    OPERACIÓN EN VIVO
+                  </p>
+                  <h2 class="font-heading text-sm sm:text-base font-bold text-white mt-0.5 lang-fade" data-i18n="panelTitle">
+                    Panel de Ejecución Semanal Scalar
+                  </h2>
+                </div>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-400/15 text-[11px] font-heading font-bold text-emerald-300 border border-emerald-400/30">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                  <span class="lang-fade" data-i18n="panelLiveTag">100% Humano</span>
+                </span>
+              </div>
+
+              <!-- Segment Selector Tabs -->
+              <div class="px-5 sm:px-6 pt-4 pb-3 bg-slate-50 border-b border-slate-200/80">
+                <div class="grid grid-cols-3 gap-1.5 p-1 rounded-xl bg-slate-200/75" role="tablist" aria-label="Segmentos B2B">
+                  <button
+                    type="button"
+                    id="case-tab-0"
+                    onclick="selectCaseVertical(0)"
+                    class="font-heading text-xs font-bold py-2 px-2.5 rounded-lg transition-all bg-white text-[#0A1936] shadow-sm"
+                  >
+                    <span class="lang-fade" data-i18n="caseTab0">Consultoría B2B</span>
+                  </button>
+                  <button
+                    type="button"
+                    id="case-tab-1"
+                    onclick="selectCaseVertical(1)"
+                    class="font-heading text-xs font-semibold py-2 px-2.5 rounded-lg transition-all text-slate-600 hover:text-[#0A1936]"
+                  >
+                    <span class="lang-fade" data-i18n="caseTab1">Software &amp; Tech</span>
+                  </button>
+                  <button
+                    type="button"
+                    id="case-tab-2"
+                    onclick="selectCaseVertical(2)"
+                    class="font-heading text-xs font-semibold py-2 px-2.5 rounded-lg transition-all text-slate-600 hover:text-[#0A1936]"
+                  >
+                    <span class="lang-fade" data-i18n="caseTab2">Servicios Corp.</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Signal + Multichannel Touchpoints Flow -->
+              <div class="p-5 sm:p-6 space-y-4">
+                <!-- Step 1: Signal -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-7 h-7 rounded-lg bg-blue-50 border border-blue-200 text-blue-700 font-heading text-xs font-extrabold flex items-center justify-center flex-shrink-0 mt-0.5 tabular-nums">
+                    01
+                  </div>
+                  <div>
+                    <h3 class="font-heading text-sm font-bold text-[#0A1936] lang-fade" data-i18n="stage1Title">
+                      Señal real de mercado verificada
+                    </h3>
+                    <p id="case-stage-1" class="text-xs sm:text-[13px] text-slate-600 leading-relaxed mt-0.5">
+                      Firma mediana incorporando nueva gerencia financiera. Excluida tu lista negra de clientes actuales.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Step 2: 1-to-1 Email & LinkedIn -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-7 h-7 rounded-lg bg-blue-50 border border-blue-200 text-blue-700 font-heading text-xs font-extrabold flex items-center justify-center flex-shrink-0 mt-0.5 tabular-nums">
+                    02
+                  </div>
+                  <div>
+                    <h3 class="font-heading text-sm font-bold text-[#0A1936] lang-fade" data-i18n="stage2Title">
+                      Correo 1 a 1 y conexión ejecutiva LinkedIn
+                    </h3>
+                    <p id="case-stage-2" class="text-xs sm:text-[13px] text-slate-600 leading-relaxed mt-0.5">
+                      Redactado personalmente por Pablo al Socio o Gerente General, con contexto real y cero plantillas robóticas.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Step 3: Executive Call & WhatsApp -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-7 h-7 rounded-lg bg-blue-50 border border-blue-200 text-blue-700 font-heading text-xs font-extrabold flex items-center justify-center flex-shrink-0 mt-0.5 tabular-nums">
+                    03
+                  </div>
+                  <div>
+                    <h3 class="font-heading text-sm font-bold text-[#0A1936] lang-fade" data-i18n="stage3Title">
+                      Llamada ejecutiva y seguimiento WhatsApp
+                    </h3>
+                    <p id="case-stage-3" class="text-xs sm:text-[13px] text-slate-600 leading-relaxed mt-0.5">
+                      Conversación telefónica directa para validar interés real, resolver dudas iniciales y asegurar asistencia.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Step 4: Qualified Meeting -->
+                <div class="flex items-start gap-3.5 p-3.5 rounded-xl bg-emerald-50/80 border border-emerald-200">
+                  <div class="w-7 h-7 rounded-lg bg-emerald-600 text-white font-heading text-xs font-extrabold flex items-center justify-center flex-shrink-0 mt-0.5 tabular-nums">
+                    04
+                  </div>
+                  <div>
+                    <h3 class="font-heading text-sm font-bold text-[#0A1936] lang-fade" data-i18n="stage4Title">
+                      Reunión calificada en tu calendario
+                    </h3>
+                    <p id="case-stage-4" class="text-xs sm:text-[13px] text-slate-700 leading-relaxed mt-0.5">
+                      Decisor confirmado con invitación aceptada y ficha previa del desafío conversado lista para tu llamada.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- 3 Verifiable Metrics Footer Bar -->
+                <div class="pt-4 border-t border-slate-200/90 grid grid-cols-3 gap-2 text-center">
+                  <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200/70">
+                    <div class="font-heading text-base sm:text-lg font-extrabold text-[#1D4ED8] tabular-nums">12+</div>
+                    <div class="text-[11px] font-medium text-slate-600 leading-tight mt-0.5 lang-fade" data-i18n="metric1Label">
+                      Reuniones calif./mes
+                    </div>
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200/70">
+                    <div class="font-heading text-base sm:text-lg font-extrabold text-[#0A1936] tabular-nums">&lt; 45d</div>
+                    <div class="text-[11px] font-medium text-slate-600 leading-tight mt-0.5 lang-fade" data-i18n="metric2Label">
+                      Time-to-pipeline
+                    </div>
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200/70">
+                    <div class="font-heading text-base sm:text-lg font-extrabold text-emerald-700 tabular-nums">100%</div>
+                    <div class="text-[11px] font-medium text-slate-600 leading-tight mt-0.5 lang-fade" data-i18n="metric3Label">
+                      Operación senior
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 2. EL DILEMA COMERCIAL B2B (EXECUTIVE NAVY #0B1D3A)       -->
+    <!-- ========================================================= -->
+    <section id="problema" class="section-navy-dilemma py-20 sm:py-26 text-white border-b border-sky-400/15 scroll-mt-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12 sm:mb-14">
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-400/10 border border-sky-400/25 font-heading text-xs font-bold uppercase tracking-wider text-sky-300 lang-fade" data-i18n="probEyebrow">
+            EL DILEMA COMERCIAL B2B
+          </span>
+          <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-white mt-3.5 headline-tight lang-fade" data-i18n="probTitle">
+            Por qué las empresas B2B de servicios, consultoría y tecnología se estancan al buscar nuevas cuentas
+          </h2>
+          <p class="text-[#CBD5E1] mt-3.5 text-base sm:text-lg leading-relaxed lang-fade" data-i18n="probSubtitle">
+            Cuando quieres crecer fuera de tu red actual en Chile y LATAM, el mercado suele empujarte hacia tres caminos defectuosos.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-7">
+          <!-- Card 1 -->
+          <div class="rounded-2xl bg-[#11264B]/95 border border-sky-400/20 hover:border-sky-400/40 p-7 flex flex-col justify-between transition-colors shadow-lg shadow-black/10">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-sky-400/15 border border-sky-400/25 text-sky-300 flex items-center justify-center mb-5">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                </svg>
+              </div>
+              <h3 class="font-heading text-lg sm:text-xl font-bold text-white mb-2.5 lang-fade" data-i18n="prob1Title">
+                Depender solo de referidos y red actual
+              </h3>
+              <p class="text-sm sm:text-[15px] text-[#CBD5E1] leading-relaxed lang-fade" data-i18n="prob1Desc">
+                Entregas un servicio excelente, pero vives meses impredecibles sin control real sobre cuándo entra la próxima cuenta corporativa ni cómo proyectar el trimestre.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-sky-300/15 font-heading text-xs font-bold text-amber-300 lang-fade" data-i18n="prob1Tag">
+              Riesgo: pipeline impredecible mes a mes
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="rounded-2xl bg-[#11264B]/95 border border-sky-400/20 hover:border-sky-400/40 p-7 flex flex-col justify-between transition-colors shadow-lg shadow-black/10">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-sky-400/15 border border-sky-400/25 text-sky-300 flex items-center justify-center mb-5">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <h3 class="font-heading text-lg sm:text-xl font-bold text-white mb-2.5 lang-fade" data-i18n="prob2Title">
+                Contratar un ejecutivo o SDR interno
+              </h3>
+              <p class="text-sm sm:text-[15px] text-[#CBD5E1] leading-relaxed lang-fade" data-i18n="prob2Desc">
+                Asumes de 4 a 6 meses de curva de aprendizaje, alto costo fijo mensual, licencias y supervisión constante de los socios sin ninguna garantía de tracción comercial.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-sky-300/15 font-heading text-xs font-bold text-amber-300 lang-fade" data-i18n="prob2Tag">
+              Riesgo: alto costo fijo y arranque lento
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="rounded-2xl bg-[#11264B]/95 border border-sky-400/20 hover:border-sky-400/40 p-7 flex flex-col justify-between transition-colors shadow-lg shadow-black/10">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-rose-400/15 border border-rose-400/30 text-rose-300 flex items-center justify-center mb-5">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <h3 class="font-heading text-lg sm:text-xl font-bold text-white mb-2.5 lang-fade" data-i18n="prob3Title">
+                Agencias masivas o bots de IA en automático
+              </h3>
+              <p class="text-sm sm:text-[15px] text-[#CBD5E1] leading-relaxed lang-fade" data-i18n="prob3Desc">
+                Mensajes robóticos que cualquier gerente detecta en dos segundos, quemando tu dominio corporativo y dañando el prestigio de tu firma en un mercado acotado.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-sky-300/15 font-heading text-xs font-bold text-rose-300 lang-fade" data-i18n="prob3Tag">
+              Riesgo: reputación y mercado objetivo quemados
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 3. EL MÉTODO SCALAR EN 4 ETAPAS (LUMINOUS LIGHT #F8FAFC)  -->
+    <!-- ========================================================= -->
+    <section id="metodo" class="bg-[#F8FAFC] py-20 sm:py-26 border-b border-slate-200/80 scroll-mt-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12 sm:mb-16">
+          <span class="font-heading text-xs font-bold uppercase tracking-wider text-blue-700 lang-fade" data-i18n="methodEyebrow">
+            EL MÉTODO SCALAR EN 4 ETAPAS
+          </span>
+          <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-[#0A1936] mt-2.5 headline-tight lang-fade" data-i18n="methodTitle">
+            Infraestructura propia de señales. Criterio y ejecución humana en cada conversación.
+          </h2>
+          <p class="text-slate-600 mt-3.5 text-base sm:text-lg leading-relaxed lang-fade" data-i18n="methodSubtitle">
+            Uso tecnología interna (Scalar GTM OS) para investigar el mercado con precisión quirúrgica, y opero personalmente el acercamiento con cada decisor.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-7">
+          <!-- Stage 1 -->
+          <div class="rounded-2xl bg-white border border-slate-200/90 hover:border-blue-300 p-7 sm:p-8 shadow-sm hover:shadow-md transition-all">
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-heading text-xs font-extrabold px-3 py-1 rounded-lg bg-blue-50 text-blue-700 border border-blue-200 tabular-nums">
+                ETAPA 01
+              </span>
+              <span class="font-heading text-xs font-semibold text-slate-500 lang-fade" data-i18n="m1Badge">Scalar GTM OS</span>
+            </div>
+            <h3 class="font-heading text-xl font-bold text-[#0A1936] mb-2.5 lang-fade" data-i18n="m1Title">
+              Detección Diaria de Señales de Mercado
+            </h3>
+            <p class="text-sm sm:text-[15px] text-slate-600 leading-relaxed lang-fade" data-i18n="m1Desc">
+              Identificamos empresas de tu perfil ideal con movimientos reales (contrataciones clave, expansión comercial, cambios operativos) antes de escribir una sola palabra.
+            </p>
+          </div>
+
+          <!-- Stage 2 -->
+          <div class="rounded-2xl bg-white border border-slate-200/90 hover:border-blue-300 p-7 sm:p-8 shadow-sm hover:shadow-md transition-all">
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-heading text-xs font-extrabold px-3 py-1 rounded-lg bg-blue-50 text-blue-700 border border-blue-200 tabular-nums">
+                ETAPA 02
+              </span>
+              <span class="font-heading text-xs font-semibold text-slate-500 lang-fade" data-i18n="m2Badge">Protección de Marca</span>
+            </div>
+            <h3 class="font-heading text-xl font-bold text-[#0A1936] mb-2.5 lang-fade" data-i18n="m2Title">
+              Curaduría 1 a 1 y Mapeo de Decisores
+            </h3>
+            <p class="text-sm sm:text-[15px] text-slate-600 leading-relaxed lang-fade" data-i18n="m2Desc">
+              Validación manual de cada cuenta y sus tomadores de decisión (Socios, Gerentes Generales, Directores), descartando ruido y blindando tu lista negra de clientes actuales.
+            </p>
+          </div>
+
+          <!-- Stage 3 -->
+          <div class="rounded-2xl bg-white border border-slate-200/90 hover:border-blue-300 p-7 sm:p-8 shadow-sm hover:shadow-md transition-all">
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-heading text-xs font-extrabold px-3 py-1 rounded-lg bg-blue-50 text-blue-700 border border-blue-200 tabular-nums">
+                ETAPA 03
+              </span>
+              <span class="font-heading text-xs font-semibold text-blue-700 lang-fade" data-i18n="m3Badge">Ejecución por Pablo</span>
+            </div>
+            <h3 class="font-heading text-xl font-bold text-[#0A1936] mb-2.5 lang-fade" data-i18n="m3Title">
+              Contacto Multicanal de Par a Par (Cero Bots)
+            </h3>
+            <p class="text-sm sm:text-[15px] text-slate-600 leading-relaxed lang-fade" data-i18n="m3Desc">
+              Redacto, envío, llamo por teléfono y gestiono personalmente el seguimiento por correo corporativo aislado, LinkedIn y WhatsApp con tono ejecutivo natural.
+            </p>
+          </div>
+
+          <!-- Stage 4 -->
+          <div class="rounded-2xl bg-white border border-emerald-200 hover:border-emerald-300 p-7 sm:p-8 shadow-sm hover:shadow-md transition-all">
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-heading text-xs font-extrabold px-3 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 tabular-nums">
+                ETAPA 04
+              </span>
+              <span class="font-heading text-xs font-semibold text-emerald-700 lang-fade" data-i18n="m4Badge">Pipeline Calificado</span>
+            </div>
+            <h3 class="font-heading text-xl font-bold text-[#0A1936] mb-2.5 lang-fade" data-i18n="m4Title">
+              Reuniones Calificadas en tu Agenda
+            </h3>
+            <p class="text-sm sm:text-[15px] text-slate-600 leading-relaxed lang-fade" data-i18n="m4Desc">
+              Recibes la reunión agendada con contexto completo del problema conversado y confirmación de asistencia, acompañada de reportería semanal transparente de actividad y conversión.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 4. LIDERAZGO & OPERACIÓN DIRECTA (DEEP NAVY + REAL PHOTO) -->
+    <!-- ========================================================= -->
+    <section id="liderazgo" class="section-navy-leadership py-20 sm:py-28 text-white border-b border-sky-400/15 scroll-mt-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10 sm:mb-12">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-sky-400/10 border border-sky-400/30 font-heading text-xs font-bold uppercase tracking-wider text-sky-300 lang-fade" data-i18n="leadEyebrow">
+            LIDERAZGO &amp; OPERACIÓN DIRECTA
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          <!-- Left Column: Editorial Vertical Portrait of Pablo Navarro (pablo-navarro.png) -->
+          <div class="lg:col-span-5 flex flex-col items-center lg:items-start">
+            <div
+              class="w-full max-w-[380px] aspect-[4/5] rounded-[20px] overflow-hidden relative bg-[#0B1D3A] shadow-2xl shadow-black/40"
+              style="border: 1px solid rgba(56, 189, 248, 0.28);"
+            >
+              <!-- Real Photo: object-position 50% 15% centers face, smile, blazer & tie and crops bottom pin cleanly -->
+              <img
+                src="pablo-navarro.png"
+                alt="Pablo Navarro - Fractional AE & GTM Engineer"
+                data-pablo-photo
+                onerror="handlePhotoFallback(this)"
+                class="w-full h-full pablo-photo-crop"
+              />
+
+              <!-- Elegant Fallback ONLY shown if sandbox preview blocks relative local path -->
+              <div
+                data-pablo-fallback-box
+                class="hidden absolute inset-0 bg-gradient-to-b from-[#0E234A] via-[#0A1936] to-[#071228] flex flex-col items-center justify-center p-6 text-center pb-36"
+              >
+                <div class="w-24 h-24 rounded-full bg-sky-400/15 border-2 border-sky-300/40 flex items-center justify-center text-white font-heading text-3xl font-extrabold shadow-lg mb-4">
+                  PN
+                </div>
+                <button
+                  type="button"
+                  onclick="document.getElementById('local-photo-picker').click()"
+                  class="font-heading text-xs font-semibold px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-sky-300/30 text-sky-200 transition-colors"
+                >
+                  Previsualizar foto local (pablo-navarro.png)
+                </button>
+              </div>
+
+              <!-- Subtle bottom gradient for clean caption legibility & bottom edge cover -->
+              <div class="pointer-events-none absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-[#050D1E] via-[#050D1E]/75 to-transparent"></div>
+
+              <!-- Glassmorphism Bottom Overlay Card -->
+              <div class="absolute inset-x-3.5 bottom-3.5 rounded-2xl portrait-glass-caption border border-sky-300/20 p-4 shadow-lg">
+                <div class="flex items-start justify-between gap-2">
+                  <div>
+                    <div class="font-heading text-lg font-extrabold text-white leading-tight">Pablo Navarro</div>
+                    <div class="text-xs font-semibold text-sky-300 mt-0.5">Fractional Account Executive &amp; GTM Engineer</div>
+                  </div>
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-400/15 border border-emerald-400/30 text-[10px] font-heading font-bold text-emerald-300 flex-shrink-0">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                    <span class="lang-fade" data-i18n="portraitVerified">Directo</span>
+                  </span>
+                </div>
+
+                <p class="text-[11px] text-slate-300 mt-2 flex items-center gap-1.5">
+                  <svg class="w-3.5 h-3.5 text-sky-300 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <span class="lang-fade" data-i18n="portraitLocation">Santiago, Chile · Operación B2B LATAM &amp; US</span>
+                </p>
+
+                <div class="grid grid-cols-2 gap-2 mt-3 pt-2.5 border-t border-white/10">
+                  <a
+                    href="https://calendar.app.google/zyDsfkA3uVtDo3aG9"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="font-heading inline-flex items-center justify-center gap-1.5 py-2 px-2.5 rounded-lg bg-sky-500/20 hover:bg-sky-500/30 border border-sky-400/30 text-xs font-bold text-white transition-colors"
+                  >
+                    <span class="lang-fade" data-i18n="portraitBookBtn">Agendar</span>
+                  </a>
+                  <button
+                    type="button"
+                    onclick="copyEmailAddress()"
+                    class="font-heading inline-flex items-center justify-center gap-1.5 py-2 px-2.5 rounded-lg bg-white/10 hover:bg-white/15 border border-white/15 text-xs font-semibold text-slate-200 transition-colors"
+                  >
+                    <span id="inline-copy-badge" class="lang-fade" data-i18n="portraitEmailBtn">Copiar Correo</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: First-Person Manifesto & 3 Operational Pillars -->
+          <div class="lg:col-span-7 space-y-6">
+            <h2 class="font-heading text-2xl sm:text-3xl lg:text-[2.3rem] font-extrabold text-white leading-[1.18] headline-tight lang-fade" data-i18n="leadQuote">
+              "Tu reputación comercial no puede quedar en manos de un bot ni de un junior aprendiendo con tus cuentas clave."
+            </h2>
+
+            <div class="space-y-4 text-base sm:text-[17px] text-[#CBD5E1] leading-relaxed">
+              <p class="lang-fade" data-i18n="leadP1">
+                En mercados B2B relacionales como Chile y Latinoamérica, un Socio o Gerente General nota en dos segundos cuando recibe una plantilla automática escrita por inteligencia artificial. Ese error no solo cuesta una respuesta: cierra una puerta valiosa para tu empresa.
+              </p>
+              <p class="lang-fade" data-i18n="leadP2">
+                Por eso opero Scalar personalmente. Construí mi propia infraestructura de inteligencia comercial para detectar señales de compra reales en minutos, pero nunca delego el criterio humano: yo mismo diseño los ángulos comerciales, reviso cada prospecto uno por uno, redacto los mensajes, levanto el teléfono y sostengo las conversaciones iniciales hasta sentarte con el decisor correcto.
+              </p>
+            </div>
+
+            <!-- Signature Line -->
+            <div class="pt-1 flex items-center gap-3">
+              <div class="h-px w-10 bg-sky-400/50"></div>
+              <span class="font-heading text-sm font-bold text-sky-300 lang-fade" data-i18n="leadSignature">
+                Pablo Navarro · Fundador &amp; Operador Principal en Scalar
+              </span>
+            </div>
+
+            <!-- 3 Concrete Pillars on Navy Cards -->
+            <div class="pt-4 grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="rounded-2xl bg-[#11264B]/90 border border-sky-400/25 p-5">
+                <div class="font-heading text-sm font-extrabold text-sky-300 mb-1.5 lang-fade" data-i18n="pillar1Title">
+                  1. Ejecución 100% personal
+                </div>
+                <p class="text-xs sm:text-[13px] text-[#CBD5E1] leading-relaxed lang-fade" data-i18n="pillar1Desc">
+                  Operado directamente por Pablo de principio a fin, sin subcontratar perfiles junior ni cuentas en piloto automático.
+                </p>
+              </div>
+
+              <div class="rounded-2xl bg-[#11264B]/90 border border-sky-400/25 p-5">
+                <div class="font-heading text-sm font-extrabold text-sky-300 mb-1.5 lang-fade" data-i18n="pillar2Title">
+                  2. Máximo 4 clientes activos
+                </div>
+                <p class="text-xs sm:text-[13px] text-[#CBD5E1] leading-relaxed lang-fade" data-i18n="pillar2Desc">
+                  Capacidad estrictamente acotada y exclusividad de segmento para dedicar foco senior real y nunca competir contigo.
+                </p>
+              </div>
+
+              <div class="rounded-2xl bg-[#11264B]/90 border border-emerald-400/30 p-5">
+                <div class="font-heading text-sm font-extrabold text-emerald-300 mb-1.5 lang-fade" data-i18n="pillar3Title">
+                  3. Alineado a resultados
+                </div>
+                <p class="text-xs sm:text-[13px] text-[#CBD5E1] leading-relaxed lang-fade" data-i18n="pillar3Desc">
+                  Base mensual acotada de operación más componente variable vinculado directamente a reuniones calificadas asistidas.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 5. COMPARATIVA EJECUTIVA & FAQS (PURE WHITE #FFFFFF)      -->
+    <!-- ========================================================= -->
+    <section id="comparativa" class="bg-white py-20 sm:py-26 border-b border-slate-200/80 scroll-mt-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Part A: Executive Comparison Table -->
+        <div class="max-w-3xl mb-12">
+          <span class="font-heading text-xs font-bold uppercase tracking-wider text-blue-700 lang-fade" data-i18n="compEyebrow">
+            COMPARATIVA EJECUTIVA
+          </span>
+          <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-[#0A1936] mt-2.5 headline-tight lang-fade" data-i18n="compTitle">
+            Scalar frente a las alternativas tradicionales de prospección B2B
+          </h2>
+          <p class="text-slate-600 mt-3 text-base sm:text-lg leading-relaxed lang-fade" data-i18n="compSubtitle">
+            Evalúa con claridad quién representa a tu marca, cuánto tardas en ver tracción y cómo se protege tu inversión.
+          </p>
+        </div>
+
+        <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm bg-white">
+          <table class="w-full min-w-[780px] text-left border-collapse">
+            <thead>
+              <tr class="border-b border-slate-200 font-heading text-xs sm:text-sm">
+                <th class="py-4 px-5 w-[22%] font-bold text-slate-500 bg-slate-50 lang-fade" data-i18n="compCol0">
+                  Dimensión
+                </th>
+                <th class="py-4 px-5 w-[28%] font-extrabold text-white bg-[#0B1D3A] border-x-2 border-t-2 border-[#0B1D3A] lang-fade" data-i18n="compCol1">
+                  Scalar (Pablo Navarro · Fractional AE)
+                </th>
+                <th class="py-4 px-5 w-[25%] font-bold text-slate-700 bg-slate-50 lang-fade" data-i18n="compCol2">
+                  Contratar Ejecutivo / SDR Interno
+                </th>
+                <th class="py-4 px-5 w-[25%] font-bold text-slate-700 bg-slate-50 lang-fade" data-i18n="compCol3">
+                  Agencia Masiva / Bots de IA
+                </th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 text-sm">
+              <!-- Row 1 -->
+              <tr>
+                <td class="py-4 px-5 font-heading font-bold text-[#0A1936] lang-fade" data-i18n="compR1Label">
+                  Tiempo a primeras reuniones
+                </td>
+                <td class="py-4 px-5 bg-[#F0F7FF]/70 border-x-2 border-[#1D4ED8]/30 font-semibold text-[#0A1936] lang-fade" data-i18n="compR1Scalar">
+                  Desde las semanas 2 a 4 de operación
+                </td>
+                <td class="py-4 px-5 text-slate-600 lang-fade" data-i18n="compR1Inhouse">
+                  4 a 6 meses entre búsqueda y curva de rampa
+                </td>
+                <td class="py-4 px-5 text-slate-600 lang-fade" data-i18n="compR1Agency">
+                  2 a 3 semanas disparando volumen sin filtro real
+                </td>
+              </tr>
+              <!-- Row 2 -->
+              <tr>
+                <td class="py-4 px-5 font-heading font-bold text-[#0A1936] lang-fade" data-i18n="compR2Label">
+                  Quién habla con tus clientes
+                </td>
+                <td class="py-4 px-5 bg-[#F0F7FF]/70 border-x-2 border-[#1D4ED8]/30 font-semibold text-[#0A1936] lang-fade" data-i18n="compR2Scalar">
+                  Pablo Navarro directamente (trato senior de par a par)
+                </td>
+                <td class="py-4 px-5 text-slate-600 lang-fade" data-i18n="compR2Inhouse">
+                  Perfil en aprendizaje que requiere dirección diaria
+                </td>
+                <td class="py-4 px-5 text-slate-600 lang-fade" data-i18n="compR2Agency">
+                  Secuencias automáticas o ejecutivos junior rotativos
+                </td>
+              </tr>
+              <!-- Row 3 -->
+              <tr>
+                <td class="py-4 px-5 font-heading font-bold text-[#0A1936] lang-fade" data-i18n="compR3Label">
+                  Riesgo y costo fijo
+                </td>
+                <td class="py-4 px-5 bg-[#F0F7FF]/70 border-x-2 border-[#1D4ED8]/30 font-semibold text-[#1D4ED8] lang-fade" data-i18n="compR3Scalar">
+                  Base mensual acotada + variable por reunión asistida
+                </td>
+                <td class="py-4 px-5 text-slate-600 lang-fade" data-i18n="compR3Inhouse">
+                  Sueldo fijo alto, leyes sociales, software e indemnización
+                </td>
+                <td class="py-4 px-5 text-slate-600 lang-fade" data-i18n="compR3Agency">
+                  Fee mensual fijo cobrado aunque no haya reuniones útiles
+                </td>
+              </tr>
+              <!-- Row 4 -->
+              <tr>
+                <td class="py-4 px-5 font-heading font-bold text-[#0A1936] lang-fade" data-i18n="compR4Label">
+                  Protección de dominio y marca
+                </td>
+                <td class="py-4 px-5 bg-[#F0F7FF]/70 border-x-2 border-[#1D4ED8]/30 font-semibold text-[#0A1936] lang-fade" data-i18n="compR4Scalar">
+                  Infraestructura aislada, blocklist activa y envíos 1 a 1
+                </td>
+                <td class="py-4 px-5 text-slate-600 lang-fade" data-i18n="compR4Inhouse">
+                  Suele operar sobre tu dominio corporativo principal
+                </td>
+                <td class="py-4 px-5 text-slate-600 lang-fade" data-i18n="compR4Agency">
+                  Alto riesgo de spam y desgaste de marca en tu industria
+                </td>
+              </tr>
+              <!-- Row 5 -->
+              <tr>
+                <td class="py-4 px-5 font-heading font-bold text-[#0A1936] lang-fade" data-i18n="compR5Label">
+                  Trazabilidad semanal
+                </td>
+                <td class="py-4 px-5 bg-[#F0F7FF]/70 border-x-2 border-b-2 border-[#1D4ED8]/30 font-semibold text-[#0A1936] lang-fade" data-i18n="compR5Scalar">
+                  Reporte claro de cuentas evaluadas, toques por canal y feedback
+                </td>
+                <td class="py-4 px-5 text-slate-600 lang-fade" data-i18n="compR5Inhouse">
+                  Depende de qué tan riguroso sea llenando el CRM
+                </td>
+                <td class="py-4 px-5 text-slate-600 lang-fade" data-i18n="compR5Agency">
+                  Métricas vanidosas de apertura sin contexto comercial
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Part B: 3 Executive FAQs Accordion -->
+        <div class="max-w-4xl mx-auto mt-16 sm:mt-20">
+          <div class="text-center mb-9">
+            <span class="font-heading text-xs font-bold uppercase tracking-wider text-blue-700 lang-fade" data-i18n="faqEyebrow">
+              PREGUNTAS FRECUENTES
+            </span>
+            <h3 class="font-heading text-xl sm:text-3xl font-extrabold text-[#0A1936] mt-2 headline-tight lang-fade" data-i18n="faqTitle">
+              Respuestas claras antes de conversar
+            </h3>
+          </div>
+
+          <div class="space-y-3.5">
+            <!-- FAQ 1 -->
+            <div class="rounded-2xl border border-slate-200 bg-slate-50/60 overflow-hidden">
+              <button
+                type="button"
+                onclick="toggleFaq(0)"
+                aria-expanded="true"
+                id="faq-btn-0"
+                class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-slate-100/70 transition-colors"
+              >
+                <span class="font-heading text-sm sm:text-base font-bold text-[#0A1936] lang-fade" data-i18n="faq1Q">
+                  ¿Cómo protegemos el dominio y la reputación de mi empresa?
+                </span>
+                <span id="faq-icon-0" class="w-7 h-7 rounded-full bg-white border border-slate-200 flex items-center justify-center text-[#0A1936] transition-transform duration-200 rotate-180 flex-shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </button>
+              <div id="faq-panel-0" class="px-6 pb-5 text-sm sm:text-[15px] text-slate-600 leading-relaxed lang-fade" data-i18n="faq1A">
+                Nunca disparamos campañas desde tu dominio corporativo principal. Configuramos infraestructura dedicada con autenticación completa (SPF, DKIM y DMARC), cargamos desde el primer día tu lista negra de clientes actuales o cuentas intocables, y trabajamos con volúmenes diarios bajos y personalizados a escala humana.
+              </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="rounded-2xl border border-slate-200 bg-slate-50/60 overflow-hidden">
+              <button
+                type="button"
+                onclick="toggleFaq(1)"
+                aria-expanded="false"
+                id="faq-btn-1"
+                class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-slate-100/70 transition-colors"
+              >
+                <span class="font-heading text-sm sm:text-base font-bold text-[#0A1936] lang-fade" data-i18n="faq2Q">
+                  ¿Qué necesito tener listo para partir?
+                </span>
+                <span id="faq-icon-1" class="w-7 h-7 rounded-full bg-white border border-slate-200 flex items-center justify-center text-[#0A1936] transition-transform duration-200 flex-shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </button>
+              <div id="faq-panel-1" class="hidden px-6 pb-5 text-sm sm:text-[15px] text-slate-600 leading-relaxed lang-fade" data-i18n="faq2A">
+                Solo necesitamos una oferta B2B validada (con al menos un par de casos de éxito reales), claridad sobre quién toma la decisión de compra y disponibilidad en tu agenda para atender a los prospectos calificados. De la arquitectura técnica, investigación de cuentas, redacción y contacto multicanal me encargo íntegramente yo.
+              </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="rounded-2xl border border-slate-200 bg-slate-50/60 overflow-hidden">
+              <button
+                type="button"
+                onclick="toggleFaq(2)"
+                aria-expanded="false"
+                id="faq-btn-2"
+                class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-slate-100/70 transition-colors"
+              >
+                <span class="font-heading text-sm sm:text-base font-bold text-[#0A1936] lang-fade" data-i18n="faq3Q">
+                  ¿En cuánto tiempo empezamos a ver reuniones calificadas?
+                </span>
+                <span id="faq-icon-2" class="w-7 h-7 rounded-full bg-white border border-slate-200 flex items-center justify-center text-[#0A1936] transition-transform duration-200 flex-shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </button>
+              <div id="faq-panel-2" class="hidden px-6 pb-5 text-sm sm:text-[15px] text-slate-600 leading-relaxed lang-fade" data-i18n="faq3A">
+                Las primeras dos semanas se dedican a configurar infraestructura, afinar ángulos por perfil de decisor y curar las primeras cuentas con señales activas. A partir de la tercera y cuarta semana comienzan a agendarse las primeras conversaciones calificadas, alcanzando ritmo estable dentro de los primeros 45 días.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 6. CLOSING CONVERSION & FOOTER (EXECUTIVE NAVY #0A1936)   -->
+    <!-- ========================================================= -->
+    <section class="section-navy-closing text-white pt-20 pb-12">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <!-- Circular Avatar of Pablo Navarro -->
+        <div class="mx-auto w-20 h-20 rounded-full overflow-hidden border-2 border-sky-400/60 bg-[#0E234A] shadow-xl flex items-center justify-center mb-6">
+          <img
+            src="pablo-navarro.png"
+            alt="Pablo Navarro"
+            data-pablo-photo
+            onerror="handlePhotoFallback(this)"
+            class="w-full h-full pablo-photo-crop"
+          />
+          <span data-pablo-initials class="hidden font-heading text-xl font-extrabold text-white">PN</span>
+        </div>
+
+        <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-sky-400/10 border border-sky-400/25 font-heading text-xs font-bold text-sky-300 uppercase tracking-wider mb-4 lang-fade" data-i18n="closeEyebrow">
+          CONVERSACIÓN DIRECTA · SIN PITCH ENLATADO
+        </span>
+
+        <h2 class="font-heading text-2xl sm:text-4xl lg:text-[2.6rem] font-extrabold text-white leading-tight headline-tight max-w-3xl mx-auto lang-fade" data-i18n="closeTitle">
+          Revisemos en 25 minutos cómo abrir conversaciones con tus próximas cuentas clave
+        </h2>
+
+        <p class="text-[#CBD5E1] text-base sm:text-lg max-w-2xl mx-auto mt-4 leading-relaxed lang-fade" data-i18n="closeSub">
+          Analizamos tu cliente ideal, revisamos señales reales disponibles en tu industria y definimos con total franqueza si este modelo es el paso correcto para tu empresa hoy.
+        </p>
+
+        <!-- Conversion Buttons -->
+        <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3.5 mt-9">
+          <a
+            href="https://calendar.app.google/zyDsfkA3uVtDo3aG9"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="font-heading w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl text-sm sm:text-base font-extrabold text-white cta-header-gradient shadow-lg shadow-sky-500/25 transition-all"
+          >
+            <svg class="w-5 h-5 text-white flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+            <span class="lang-fade" data-i18n="closePrimaryCta">Agendar en Google Calendar</span>
+          </a>
+
+          <a
+            id="footer-whatsapp-link"
+            href="https://wa.me/56988069889?text=Hola%20Pablo%2C%20vi%20gtm.scalar-app.com%20y%20me%20gustar%C3%ADa%20evaluar%20c%C3%B3mo%20activar%20prospecci%C3%B3n%20B2B."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="font-heading w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl text-sm font-bold text-white bg-white/10 hover:bg-white/15 border border-sky-300/25 transition-all tabular-nums"
+          >
+            <svg class="w-4 h-4 text-emerald-400 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+            <span class="lang-fade" data-i18n="closeSecondaryCta">WhatsApp +56 9 8806 9889</span>
+          </a>
+
+          <button
+            type="button"
+            onclick="copyEmailAddress()"
+            class="font-heading w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-4 rounded-xl text-sm font-semibold text-slate-200 bg-[#08142C]/80 hover:bg-[#0D2247] border border-slate-700 hover:border-sky-400/40 transition-all"
+          >
+            <svg class="w-4 h-4 text-sky-300 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span>pablo.navarro@gtm.scalar-app.com</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Footer Bottom Bar (#060F22 tone) -->
+      <footer class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-20 pt-8 border-t border-sky-400/15">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-6 text-xs sm:text-sm text-slate-400">
+          <div class="flex items-center gap-3">
+            <svg viewBox="0 0 120 120" fill="none" class="w-8 h-8 flex-shrink-0" aria-hidden="true">
+              <polygon points="86,14 108,32 108,106 86,88" fill="#0D2247" stroke="#2563EB" stroke-width="3.5" />
+              <polygon points="12,88 86,88 108,106 34,106" fill="#07132B" stroke="#00E5FF" stroke-width="3.5" />
+              <rect x="12" y="14" width="74" height="74" rx="4" fill="#07132B" stroke="#38BDF8" stroke-width="4" />
+              <polygon points="49,42 58,51 49,60 40,51" fill="#00E5FF" />
+            </svg>
+            <div class="flex flex-wrap items-center gap-x-2 gap-y-1">
+              <span class="font-heading font-extrabold text-white tracking-wide">SCALAR</span>
+              <span class="text-slate-600">·</span>
+              <span>gtm.scalar-app.com</span>
+              <span class="text-slate-600">·</span>
+              <span class="lang-fade" data-i18n="footerCopy">© 2026 Scalar GTM Engineering. Todos los derechos reservados.</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-5 font-medium">
+            <a href="#metodo" class="hover:text-white transition-colors lang-fade" data-i18n="navMethod">Método</a>
+            <a href="#liderazgo" class="hover:text-white transition-colors lang-fade" data-i18n="navLeadership">Operación Directa</a>
+            <a href="#comparativa" class="hover:text-white transition-colors lang-fade" data-i18n="navComparison">Comparativa</a>
+            <button
+              type="button"
+              id="footer-lang-btn"
+              onclick="toggleLanguage()"
+              class="font-heading text-xs font-bold px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-white/15 text-sky-300 border border-sky-400/25 transition-colors"
+            >
+              Switch to English (EN)
+            </button>
+          </div>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Non-blocking Toast Notification -->
+  <div
+    id="toast-notification"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-200 px-4 py-3 rounded-xl bg-[#0B1D3A] border border-sky-400/35 text-white text-xs sm:text-sm font-heading font-semibold shadow-2xl"
+  >
+    Correo copiado: pablo.navarro@gtm.scalar-app.com
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- BILINGUAL ENGINE (ES DEFAULT | EN), PHOTO & UI LOGIC      -->
+  <!-- ========================================================= -->
+  <script>
+    let currentLang = 'es';
+    let currentVertical = 0;
+
+    // Zero long em-dashes anywhere in ES or EN
+    const i18n = {
+      es: {
+        pageTitle: 'Scalar | Prospección B2B Operada por Pablo Navarro',
+        brandTagline: 'GTM Partner',
+        navProblem: 'El Dilema',
+        navMethod: 'Método',
+        navLeadership: 'Operación Directa',
+        navComparison: 'Comparativa',
+        navCta: 'Agendar Diagnóstico',
+
+        heroBadge: 'Operación comercial senior 1 a 1 · Cupo limitado a 4 empresas activas',
+        heroTitle: 'Pipeline B2B predecible con decisores reales, operado personalmente por un especialista senior.',
+        heroSubtitle: 'Abro conversaciones comerciales con Socios, Gerentes Generales y Directores para tu empresa sin bots genéricos ni meses de curva de aprendizaje contratando a ciegas. Ingeniería propia de señales de mercado respaldada por contacto humano real en correo, teléfono, LinkedIn y WhatsApp.',
+        heroPrimaryCta: 'Agendar Diagnóstico de 25 min',
+        heroSecondaryCta: 'Hablar con Pablo por WhatsApp',
+        heroCredLine1: 'Atendido y ejecutado directamente por Pablo Navarro',
+        heroCredLine2: 'Fractional AE & GTM Engineer · Sin delegar tus cuentas en perfiles junior ni bots',
+
+        panelEyebrow: 'OPERACIÓN EN VIVO',
+        panelTitle: 'Panel de Ejecución Semanal Scalar',
+        panelLiveTag: '100% Humano',
+        caseTab0: 'Consultoría B2B',
+        caseTab1: 'Software & Tech',
+        caseTab2: 'Servicios Corp.',
+        stage1Title: 'Señal real de mercado verificada',
+        stage2Title: 'Correo 1 a 1 y conexión ejecutiva LinkedIn',
+        stage3Title: 'Llamada ejecutiva y seguimiento WhatsApp',
+        stage4Title: 'Reunión calificada en tu calendario',
+        metric1Label: 'Reuniones calif./mes',
+        metric2Label: 'Time-to-pipeline',
+        metric3Label: 'Operación senior',
+
+        probEyebrow: 'EL DILEMA COMERCIAL B2B',
+        probTitle: 'Por qué las empresas B2B de servicios, consultoría y tecnología se estancan al buscar nuevas cuentas',
+        probSubtitle: 'Cuando quieres crecer fuera de tu red actual en Chile y LATAM, el mercado suele empujarte hacia tres caminos defectuosos.',
+        prob1Title: 'Depender solo de referidos y red actual',
+        prob1Desc: 'Entregas un servicio excelente, pero vives meses impredecibles sin control real sobre cuándo entra la próxima cuenta corporativa ni cómo proyectar el trimestre.',
+        prob1Tag: 'Riesgo: pipeline impredecible mes a mes',
+        prob2Title: 'Contratar un ejecutivo o SDR interno',
+        prob2Desc: 'Asumes de 4 a 6 meses de curva de aprendizaje, alto costo fijo mensual, licencias y supervisión constante de los socios sin ninguna garantía de tracción comercial.',
+        prob2Tag: 'Riesgo: alto costo fijo y arranque lento',
+        prob3Title: 'Agencias masivas o bots de IA en automático',
+        prob3Desc: 'Mensajes robóticos que cualquier gerente detecta en dos segundos, quemando tu dominio corporativo y dañando el prestigio de tu firma en un mercado acotado.',
+        prob3Tag: 'Riesgo: reputación y mercado objetivo quemados',
+
+        methodEyebrow: 'EL MÉTODO SCALAR EN 4 ETAPAS',
+        methodTitle: 'Infraestructura propia de señales. Criterio y ejecución humana en cada conversación.',
+        methodSubtitle: 'Uso tecnología interna (Scalar GTM OS) para investigar el mercado con precisión quirúrgica, y opero personalmente el acercamiento con cada decisor.',
+        m1Badge: 'Scalar GTM OS',
+        m1Title: 'Detección Diaria de Señales de Mercado',
+        m1Desc: 'Identificamos empresas de tu perfil ideal con movimientos reales (contrataciones clave, expansión comercial, cambios operativos) antes de escribir una sola palabra.',
+        m2Badge: 'Protección de Marca',
+        m2Title: 'Curaduría 1 a 1 y Mapeo de Decisores',
+        m2Desc: 'Validación manual de cada cuenta y sus tomadores de decisión (Socios, Gerentes Generales, Directores), descartando ruido y blindando tu lista negra de clientes actuales.',
+        m3Badge: 'Ejecución por Pablo',
+        m3Title: 'Contacto Multicanal de Par a Par (Cero Bots)',
+        m3Desc: 'Redacto, envío, llamo por teléfono y gestiono personalmente el seguimiento por correo corporativo aislado, LinkedIn y WhatsApp con tono ejecutivo natural.',
+        m4Badge: 'Pipeline Calificado',
+        m4Title: 'Reuniones Calificadas en tu Agenda',
+        m4Desc: 'Recibes la reunión agendada con contexto completo del problema conversado y confirmación de asistencia, acompañada de reportería semanal transparente de actividad y conversión.',
+
+        leadEyebrow: 'LIDERAZGO & OPERACIÓN DIRECTA',
+        portraitVerified: 'Directo',
+        portraitLocation: 'Santiago, Chile · Operación B2B LATAM & US',
+        portraitBookBtn: 'Agendar',
+        portraitEmailBtn: 'Copiar Correo',
+        copiedInline: 'Copiado',
+        leadQuote: '"Tu reputación comercial no puede quedar en manos de un bot ni de un junior aprendiendo con tus cuentas clave."',
+        leadP1: 'En mercados B2B relacionales como Chile y Latinoamérica, un Socio o Gerente General nota en dos segundos cuando recibe una plantilla automática escrita por inteligencia artificial. Ese error no solo cuesta una respuesta: cierra una puerta valiosa para tu empresa.',
+        leadP2: 'Por eso opero Scalar personalmente. Construí mi propia infraestructura de inteligencia comercial para detectar señales de compra reales en minutos, pero nunca delego el criterio humano: yo mismo diseño los ángulos comerciales, reviso cada prospecto uno por uno, redacto los mensajes, levanto el teléfono y sostengo las conversaciones iniciales hasta sentarte con el decisor correcto.',
+        leadSignature: 'Pablo Navarro · Fundador & Operador Principal en Scalar',
+        pillar1Title: '1. Ejecución 100% personal',
+        pillar1Desc: 'Operado directamente por Pablo de principio a fin, sin subcontratar perfiles junior ni cuentas en piloto automático.',
+        pillar2Title: '2. Máximo 4 clientes activos',
+        pillar2Desc: 'Capacidad estrictamente acotada y exclusividad de segmento para dedicar foco senior real y nunca competir contigo.',
+        pillar3Title: '3. Alineado a resultados',
+        pillar3Desc: 'Base mensual acotada de operación más componente variable vinculado directamente a reuniones calificadas asistidas.',
+
+        compEyebrow: 'COMPARATIVA EJECUTIVA',
+        compTitle: 'Scalar frente a las alternativas tradicionales de prospección B2B',
+        compSubtitle: 'Evalúa con claridad quién representa a tu marca, cuánto tardas en ver tracción y cómo se protege tu inversión.',
+        compCol0: 'Dimensión',
+        compCol1: 'Scalar (Pablo Navarro · Fractional AE)',
+        compCol2: 'Contratar Ejecutivo / SDR Interno',
+        compCol3: 'Agencia Masiva / Bots de IA',
+        compR1Label: 'Tiempo a primeras reuniones',
+        compR1Scalar: 'Desde las semanas 2 a 4 de operación',
+        compR1Inhouse: '4 a 6 meses entre búsqueda y curva de rampa',
+        compR1Agency: '2 a 3 semanas disparando volumen sin filtro real',
+        compR2Label: 'Quién habla con tus clientes',
+        compR2Scalar: 'Pablo Navarro directamente (trato senior de par a par)',
+        compR2Inhouse: 'Perfil en aprendizaje que requiere dirección diaria',
+        compR2Agency: 'Secuencias automáticas o ejecutivos junior rotativos',
+        compR3Label: 'Riesgo y costo fijo',
+        compR3Scalar: 'Base mensual acotada + variable por reunión asistida',
+        compR3Inhouse: 'Sueldo fijo alto, leyes sociales, software e indemnización',
+        compR3Agency: 'Fee mensual fijo cobrado aunque no haya reuniones útiles',
+        compR4Label: 'Protección de dominio y marca',
+        compR4Scalar: 'Infraestructura aislada, blocklist activa y envíos 1 a 1',
+        compR4Inhouse: 'Suele operar sobre tu dominio corporativo principal',
+        compR4Agency: 'Alto riesgo de spam y desgaste de marca en tu industria',
+        compR5Label: 'Trazabilidad semanal',
+        compR5Scalar: 'Reporte claro de cuentas evaluadas, toques por canal y feedback',
+        compR5Inhouse: 'Depende de qué tan riguroso sea llenando el CRM',
+        compR5Agency: 'Métricas vanidosas de apertura sin contexto comercial',
+
+        faqEyebrow: 'PREGUNTAS FRECUENTES',
+        faqTitle: 'Respuestas claras antes de conversar',
+        faq1Q: '¿Cómo protegemos el dominio y la reputación de mi empresa?',
+        faq1A: 'Nunca disparamos campañas desde tu dominio corporativo principal. Configuramos infraestructura dedicada con autenticación completa (SPF, DKIM y DMARC), cargamos desde el primer día tu lista negra de clientes actuales o cuentas intocables, y trabajamos con volúmenes diarios bajos y personalizados a escala humana.',
+        faq2Q: '¿Qué necesito tener listo para partir?',
+        faq2A: 'Solo necesitamos una oferta B2B validada (con al menos un par de casos de éxito reales), claridad sobre quién toma la decisión de compra y disponibilidad en tu agenda para atender a los prospectos calificados. De la arquitectura técnica, investigación de cuentas, redacción y contacto multicanal me encargo íntegramente yo.',
+        faq3Q: '¿En cuánto tiempo empezamos a ver reuniones calificadas?',
+        faq3A: 'Las primeras dos semanas se dedican a configurar infraestructura, afinar ángulos por perfil de decisor y curar las primeras cuentas con señales activas. A partir de la tercera y cuarta semana comienzan a agendarse las primeras conversaciones calificadas, alcanzando ritmo estable dentro de los primeros 45 días.',
+
+        closeEyebrow: 'CONVERSACIÓN DIRECTA · SIN PITCH ENLATADO',
+        closeTitle: 'Revisemos en 25 minutos cómo abrir conversaciones con tus próximas cuentas clave',
+        closeSub: 'Analizamos tu cliente ideal, revisamos señales reales disponibles en tu industria y definimos con total franqueza si este modelo es el paso correcto para tu empresa hoy.',
+        closePrimaryCta: 'Agendar en Google Calendar',
+        closeSecondaryCta: 'WhatsApp +56 9 8806 9889',
+        footerCopy: '© 2026 Scalar GTM Engineering. Todos los derechos reservados.',
+        footerSwitch: 'Switch to English (EN)',
+        toastCopied: 'Correo copiado: pablo.navarro@gtm.scalar-app.com',
+        whatsappText: 'Hola Pablo, vi gtm.scalar-app.com y me gustaría evaluar cómo activar prospección B2B.'
+      },
+
+      en: {
+        pageTitle: 'Scalar | Executive B2B Outbound Operated by Pablo Navarro',
+        brandTagline: 'GTM Partner',
+        navProblem: 'The Dilemma',
+        navMethod: 'Method',
+        navLeadership: 'Direct Operation',
+        navComparison: 'Comparison',
+        navCta: 'Book Diagnostic',
+
+        heroBadge: '1-to-1 Senior Commercial Operation · Capped at 4 active client companies',
+        heroTitle: 'Predictable B2B pipeline with real decision-makers, personally operated by a senior specialist.',
+        heroSubtitle: 'I open qualified commercial conversations with Managing Partners, CEOs, and Directors for your company without generic AI bots or months of blind hiring ramp-up. Proprietary market-signal engineering backed by real human execution across email, phone, LinkedIn, and WhatsApp.',
+        heroPrimaryCta: 'Book 25-min Diagnostic Call',
+        heroSecondaryCta: 'Message Pablo on WhatsApp',
+        heroCredLine1: 'Personally led and executed by Pablo Navarro',
+        heroCredLine2: 'Fractional AE & GTM Engineer · Never delegated to junior reps or automated bots',
+
+        panelEyebrow: 'LIVE EXECUTION',
+        panelTitle: 'Scalar Weekly Execution Panel',
+        panelLiveTag: '100% Human',
+        caseTab0: 'B2B Consulting',
+        caseTab1: 'Software & Tech',
+        caseTab2: 'Corp. Services',
+        stage1Title: 'Verified live market signal',
+        stage2Title: '1-to-1 email & executive LinkedIn outreach',
+        stage3Title: 'Executive phone call & WhatsApp follow-up',
+        stage4Title: 'Qualified meeting on your calendar',
+        metric1Label: 'Qualified mtgs/mo',
+        metric2Label: 'Time-to-pipeline',
+        metric3Label: 'Senior human-led',
+
+        probEyebrow: 'THE B2B GROWTH DILEMMA',
+        probTitle: 'Why B2B consulting, software, and service firms stall when pursuing net-new accounts',
+        probSubtitle: 'When expanding beyond referrals across LATAM or US markets, companies are usually forced into three flawed options.',
+        prob1Title: 'Relying solely on referrals & network',
+        prob1Desc: 'Your delivery is world-class, yet revenue swings unpredictably with zero control over when the next enterprise opportunity enters the pipeline.',
+        prob1Tag: 'Risk: unpredictable quarter-to-quarter pipeline',
+        prob2Title: 'Hiring an in-house sales rep or SDR',
+        prob2Desc: 'You absorb 4 to 6 months of learning curve, steep fixed payroll, software costs, and partner management overhead without guaranteed commercial traction.',
+        prob2Tag: 'Risk: high fixed burn and slow ramp-up',
+        prob3Title: 'Mass volume agencies or autopilot AI bots',
+        prob3Desc: 'Robotic templates that any executive spots in two seconds, burning your domain reputation and damaging your firm\'s credibility in tight markets.',
+        prob3Tag: 'Risk: burned domain and damaged brand equity',
+
+        methodEyebrow: 'THE 4-STAGE SCALAR METHOD',
+        methodTitle: 'Proprietary signal infrastructure. Human judgment in every single conversation.',
+        methodSubtitle: 'I use internal GTM technology (Scalar GTM OS) to research accounts with surgical precision, and personally lead outreach to every decision-maker.',
+        m1Badge: 'Scalar GTM OS',
+        m1Title: 'Daily Market Signal Detection',
+        m1Desc: 'We pinpoint ideal-fit companies showing live buying triggers (key hires, expansion moves, operational shifts) before writing a single word.',
+        m2Badge: 'Brand Protection',
+        m2Title: '1-to-1 Curation & Decision-Maker Mapping',
+        m2Desc: 'Manual verification of every target account and its buyers (Partners, CEOs, VPs), filtering out noise and enforcing your current-client Do-Not-Contact list.',
+        m3Badge: 'Executed by Pablo',
+        m3Title: 'Peer-to-Peer Multichannel Outreach (Zero Bots)',
+        m3Desc: 'I personally craft, send, call by phone, and manage follow-through across isolated corporate email, LinkedIn, and business WhatsApp in a natural executive tone.',
+        m4Badge: 'Qualified Pipeline',
+        m4Title: 'Qualified Meetings on Your Calendar',
+        m4Desc: 'You receive confirmed meetings with full context on the business problem discussed, backed by transparent weekly activity and conversion reporting.',
+
+        leadEyebrow: 'LEADERSHIP & DIRECT OPERATION',
+        portraitVerified: 'Direct',
+        portraitLocation: 'Santiago, Chile · LATAM & US B2B Operations',
+        portraitBookBtn: 'Book Call',
+        portraitEmailBtn: 'Copy Email',
+        copiedInline: 'Copied',
+        leadQuote: '"Your commercial reputation cannot be handed over to an AI bot or a junior rep practicing on your key accounts."',
+        leadP1: 'In relationship-driven B2B markets, a Managing Partner or CEO knows within two seconds when an email was mass-generated by AI. That mistake costs far more than a reply: it shuts a strategic commercial door for your firm.',
+        leadP2: 'That is why I operate Scalar personally. I built proprietary GTM intelligence infrastructure to uncover live buying signals in minutes, yet human judgment is never outsourced: I design the commercial angles, vet each account one by one, write every touchpoint, pick up the phone, and lead early conversations until you are sitting with the right buyer.',
+        leadSignature: 'Pablo Navarro · Founder & Principal Operator at Scalar',
+        pillar1Title: '1. 100% personal execution',
+        pillar1Desc: 'Operated end-to-end by Pablo himself, never subcontracted to junior reps or left on automated sequences.',
+        pillar2Title: '2. Max 4 active clients',
+        pillar2Desc: 'Strictly capped capacity and segment exclusivity so your company gets true senior focus without conflicts of interest.',
+        pillar3Title: '3. Aligned with outcomes',
+        pillar3Desc: 'Lean monthly operational base paired with performance incentives tied directly to attended qualified meetings.',
+
+        compEyebrow: 'EXECUTIVE COMPARISON',
+        compTitle: 'Scalar vs. traditional B2B outbound alternatives',
+        compSubtitle: 'Compare who represents your brand in the market, speed to pipeline, and total financial exposure.',
+        compCol0: 'Dimension',
+        compCol1: 'Scalar (Pablo Navarro · Fractional AE)',
+        compCol2: 'Hiring In-House Rep / SDR',
+        compCol3: 'Mass Volume Agency / AI Bots',
+        compR1Label: 'Time to first meetings',
+        compR1Scalar: 'Weeks 2 to 4 of active operation',
+        compR1Inhouse: '4 to 6 months across recruiting and ramp-up',
+        compR1Agency: '2 to 3 weeks blasting unfiltered lists',
+        compR2Label: 'Who speaks with your buyers',
+        compR2Scalar: 'Pablo Navarro directly (peer-level senior dialogue)',
+        compR2Inhouse: 'Junior hire requiring constant founder coaching',
+        compR2Agency: 'Automated bots or rotating junior account reps',
+        compR3Label: 'Risk & fixed overhead',
+        compR3Scalar: 'Lean monthly base + fee per attended meeting',
+        compR3Inhouse: 'High fixed salary, benefits, tooling, and severance risk',
+        compR3Agency: 'Rigid monthly retainer regardless of meeting quality',
+        compR4Label: 'Domain & brand safety',
+        compR4Scalar: 'Isolated infrastructure, active blocklist & 1-to-1 care',
+        compR4Inhouse: 'Typically sends from your primary corporate domain',
+        compR4Agency: 'High spam risk and market fatigue across your ICP',
+        compR5Label: 'Weekly accountability',
+        compR5Scalar: 'Transparent account audit, channel touches & market feedback',
+        compR5Inhouse: 'Depends entirely on rep CRM discipline',
+        compR5Agency: 'Vanity open-rate metrics detached from revenue',
+
+        faqEyebrow: 'FREQUENTLY ASKED QUESTIONS',
+        faqTitle: 'Clear answers before we speak',
+        faq1Q: 'How do you protect our corporate domain and market reputation?',
+        faq1A: 'We never send cold outreach from your primary corporate domain. We provision isolated outbound domains with full authentication (SPF, DKIM, DMARC), enforce your current-client Do-Not-Contact list from day zero, and operate at controlled human-scale daily volumes.',
+        faq2Q: 'What do we need ready before launching?',
+        faq2A: 'You simply need a validated B2B offer (backed by real client outcomes), clarity on your target decision-makers, and calendar availability to take qualified sales meetings. I handle the technical architecture, account research, copywriting, phone calls, and multichannel follow-up end to end.',
+        faq3Q: 'How soon do qualified meetings start appearing on our calendar?',
+        faq3A: 'Weeks one and two cover dedicated domain setup, commercial angle calibration, and live signal curation. Initial qualified conversations typically land in weeks three and four, reaching steady monthly cadence within the first 45 days.',
+
+        closeEyebrow: 'DIRECT CONVERSATION · ZERO CANNED PITCH',
+        closeTitle: 'Let\'s spend 25 minutes mapping how to open doors with your next key accounts',
+        closeSub: 'We will review your ideal client profile, inspect live market signals in your sector, and determine candidly whether this model is the right fit right now.',
+        closePrimaryCta: 'Book on Google Calendar',
+        closeSecondaryCta: 'WhatsApp +56 9 8806 9889',
+        footerCopy: '© 2026 Scalar GTM Engineering. All rights reserved.',
+        footerSwitch: 'Cambiar a Español (ES)',
+        toastCopied: 'Email copied: pablo.navarro@gtm.scalar-app.com',
+        whatsappText: 'Hi Pablo, I visited gtm.scalar-app.com and would like to evaluate launching B2B outbound.'
+      }
+    };
+
+    const verticalCases = {
+      es: [
+        {
+          s1: 'Firma mediana incorporando nueva gerencia financiera. Excluida tu lista negra de clientes actuales.',
+          s2: 'Redactado personalmente por Pablo al Socio o Gerente General, con contexto real y cero plantillas robóticas.',
+          s3: 'Conversación telefónica directa para validar interés real, resolver dudas iniciales y asegurar asistencia.',
+          s4: 'Decisor confirmado con invitación aceptada y ficha previa del desafío conversado lista para tu llamada.'
+        },
+        {
+          s1: 'Empresa ampliando equipo de ingeniería o modernizando operación digital en Chile o LATAM.',
+          s2: 'Acercamiento 1 a 1 al CTO, Gerente de Tecnología o Gerente de Operaciones vinculando su iniciativa activa.',
+          s3: 'Llamada ejecutiva breve y seguimiento oportuno por WhatsApp para calificar urgencia y calce técnico.',
+          s4: 'Reunión agendada con contraparte decisora, invitación aceptada en vivo y resumen ejecutivo BANT.'
+        },
+        {
+          s1: 'Compañía B2B abriendo nueva sucursal, contrato industrial o línea de servicios corporativos.',
+          s2: 'Mensaje directo al Director Comercial o Gerente General enfocado en impacto operativo y retorno medible.',
+          s3: 'Contacto telefónico directo a línea fija o móvil combinado con LinkedIn para destrabar acceso.',
+          s4: 'Reunión comercial confirmada en tu agenda con tomador de decisión validado y contexto claro.'
+        }
+      ],
+      en: [
+        {
+          s1: 'Mid-market firm onboarding new finance leadership. Cleared against your current-client blocklist.',
+          s2: 'Personally written by Pablo to the Managing Partner or CEO with real context and zero robotic templates.',
+          s3: 'Direct phone conversation to validate genuine interest, answer initial questions, and lock attendance.',
+          s4: 'Confirmed decision-maker with accepted calendar invite and pre-meeting brief ready for your call.'
+        },
+        {
+          s1: 'Company expanding engineering headcount or upgrading core systems across LATAM or US.',
+          s2: '1-to-1 outreach to the CTO, VP Engineering, or COO connecting their active initiative to your solution.',
+          s3: 'Brief executive phone call paired with timely WhatsApp follow-up to confirm urgency and technical fit.',
+          s4: 'Qualified meeting booked with technical and economic buyers plus structured BANT summary.'
+        },
+        {
+          s1: 'Corporate or industrial B2B company launching a new facility, contract, or regional expansion.',
+          s2: 'Peer-level note to the CEO or Operations Director focused on operational continuity and measurable ROI.',
+          s3: 'Direct landline or mobile call coordinated with LinkedIn outreach to reach the right executive.',
+          s4: 'Confirmed commercial meeting on your calendar with verified decision-maker and clear context.'
+        }
+      ]
+    };
+
+    // Resilient Photo Fallback ONLY activated if preview iframe cannot resolve pablo-navarro.png
+    function handlePhotoFallback(imgEl) {
+      imgEl.classList.add('hidden');
+      const parent = imgEl.parentElement;
+      if (!parent) return;
+      const initials = parent.querySelector('[data-pablo-initials]');
+      if (initials) initials.classList.remove('hidden');
+      const fallbackBox = parent.querySelector('[data-pablo-fallback-box]');
+      if (fallbackBox) fallbackBox.classList.remove('hidden');
+    }
+
+    function handleLocalPhotoUpload(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        const dataUrl = e.target.result;
+        document.querySelectorAll('[data-pablo-photo]').forEach((img) => {
+          img.src = dataUrl;
+          img.classList.remove('hidden');
+        });
+        document.querySelectorAll('[data-pablo-initials]').forEach((el) => el.classList.add('hidden'));
+        document.querySelectorAll('[data-pablo-fallback-box]').forEach((el) => el.classList.add('hidden'));
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function selectCaseVertical(index) {
+      currentVertical = index;
+      const data = verticalCases[currentLang][index];
+
+      document.getElementById('case-stage-1').textContent = data.s1;
+      document.getElementById('case-stage-2').textContent = data.s2;
+      document.getElementById('case-stage-3').textContent = data.s3;
+      document.getElementById('case-stage-4').textContent = data.s4;
+
+      for (let i = 0; i < 3; i++) {
+        const tab = document.getElementById(`case-tab-${i}`);
+        if (i === index) {
+          tab.className = 'font-heading text-xs font-bold py-2 px-2.5 rounded-lg transition-all bg-white text-[#0A1936] shadow-sm';
+        } else {
+          tab.className = 'font-heading text-xs font-semibold py-2 px-2.5 rounded-lg transition-all text-slate-600 hover:text-[#0A1936]';
+        }
+      }
+    }
+
+    function toggleFaq(index) {
+      const panel = document.getElementById(`faq-panel-${index}`);
+      const icon = document.getElementById(`faq-icon-${index}`);
+      const btn = document.getElementById(`faq-btn-${index}`);
+      const isHidden = panel.classList.contains('hidden');
+
+      if (isHidden) {
+        panel.classList.remove('hidden');
+        icon.classList.add('rotate-180');
+        btn.setAttribute('aria-expanded', 'true');
+      } else {
+        panel.classList.add('hidden');
+        icon.classList.remove('rotate-180');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    }
+
+    function toggleMobileMenu() {
+      const panel = document.getElementById('mobile-nav-panel');
+      const openIcon = document.getElementById('icon-menu-open');
+      const closeIcon = document.getElementById('icon-menu-close');
+      const btn = document.getElementById('mobile-menu-btn');
+      const willOpen = panel.classList.contains('hidden');
+
+      panel.classList.toggle('hidden');
+      openIcon.classList.toggle('hidden', willOpen);
+      closeIcon.classList.toggle('hidden', !willOpen);
+      btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+    }
+
+    function closeMobileMenu() {
+      const panel = document.getElementById('mobile-nav-panel');
+      if (!panel.classList.contains('hidden')) {
+        toggleMobileMenu();
+      }
+    }
+
+    function applyLanguage(lang, animate) {
+      if (lang !== 'es' && lang !== 'en') return;
+      currentLang = lang;
+      try {
+        localStorage.setItem('scalar_lang', lang);
+      } catch (e) {
+        // Ignore storage restrictions in sandboxed iframes
+      }
+
+      const dict = i18n[lang];
+      const runUpdate = () => {
+        document.documentElement.lang = lang;
+        document.title = dict.pageTitle;
+
+        document.querySelectorAll('[data-i18n]').forEach((el) => {
+          const key = el.getAttribute('data-i18n');
+          if (dict[key]) {
+            el.textContent = dict[key];
+          }
+        });
+
+        const btnEs = document.getElementById('btn-lang-es');
+        const btnEn = document.getElementById('btn-lang-en');
+        const activeClass = 'px-2.5 sm:px-3 py-1 rounded-full font-bold transition-all bg-sky-400 text-[#061024] shadow-sm';
+        const inactiveClass = 'px-2.5 sm:px-3 py-1 rounded-full font-semibold transition-all text-slate-300 hover:text-white';
+
+        if (lang === 'es') {
+          btnEs.className = activeClass;
+          btnEn.className = inactiveClass;
+        } else {
+          btnEn.className = activeClass;
+          btnEs.className = inactiveClass;
+        }
+
+        document.getElementById('footer-lang-btn').textContent = dict.footerSwitch;
+
+        const waUrl = `https://wa.me/56988069889?text=${encodeURIComponent(dict.whatsappText)}`;
+        document.getElementById('hero-whatsapp-link').setAttribute('href', waUrl);
+        document.getElementById('footer-whatsapp-link').setAttribute('href', waUrl);
+
+        selectCaseVertical(currentVertical);
+      };
+
+      if (animate) {
+        document.body.classList.add('lang-switching');
+        setTimeout(() => {
+          runUpdate();
+          document.body.classList.remove('lang-switching');
+        }, 90);
+      } else {
+        runUpdate();
+      }
+    }
+
+    function setLanguage(lang) {
+      applyLanguage(lang, true);
+    }
+
+    function toggleLanguage() {
+      setLanguage(currentLang === 'es' ? 'en' : 'es');
+    }
+
+    function copyEmailAddress() {
+      const email = 'pablo.navarro@gtm.scalar-app.com';
+      const textarea = document.createElement('textarea');
+      textarea.value = email;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+      } catch (err) {
+        // Fallback silent
+      }
+      document.body.removeChild(textarea);
+
+      const inlineBadge = document.getElementById('inline-copy-badge');
+      if (inlineBadge) inlineBadge.textContent = i18n[currentLang].copiedInline;
+
+      const toast = document.getElementById('toast-notification');
+      toast.textContent = i18n[currentLang].toastCopied;
+      toast.classList.remove('opacity-0', 'translate-y-2');
+      toast.classList.add('opacity-100', 'translate-y-0');
+
+      setTimeout(() => {
+        if (inlineBadge) inlineBadge.textContent = i18n[currentLang].portraitEmailBtn;
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', 'translate-y-2');
+      }, 2200);
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      let savedLang = 'es';
+      try {
+        const stored = localStorage.getItem('scalar_lang');
+        if (stored === 'en' || stored === 'es') savedLang = stored;
+      } catch (e) {
+        // Default ES
+      }
+      applyLanguage(savedLang, false);
+    });
+  </script>
+</body>
+</html>
